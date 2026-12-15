@@ -1,0 +1,275 @@
+{
+  "name": "值类型表",
+  "data": [
+    {
+      "name": "动作引用",
+      "type": "actionRef",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "@section(action),@section(hiddenAction)",
+      "tag": "@section(action),@section(hiddenAction)",
+      "describe": "引用行动或隐藏行动分区。"
+    },
+    {
+      "name": "动画引用",
+      "type": "animationRef",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "@section(animation)",
+      "tag": "@section(animation)",
+      "describe": "引用动画分区。"
+    },
+    {
+      "name": "布尔值",
+      "type": "boolean",
+      "rule": "^(?:true|false)$",
+      "external": ":",
+      "offset": "",
+      "list": "true,false",
+      "tag": "",
+      "describe": "填写 true 或 false。"
+    },
+    {
+      "name": "颜色",
+      "type": "color",
+      "rule": "^#[0-9A-Fa-f]{6}(?:[0-9A-Fa-f]{2})?$",
+      "external": ":",
+      "offset": "",
+      "list": "",
+      "tag": "",
+      "describe": "填写 #RRGGBB 或 #AARRGGBB。"
+    },
+    {
+      "name": "效果引用",
+      "type": "effectRef",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "@section(effect)",
+      "tag": "@section(effect)",
+      "describe": "引用效果分区或内置效果。"
+    },
+    {
+      "name": "文件",
+      "type": "file",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "@file(png),@file(jpg),@file(ogg),@file(wav)",
+      "tag": "@file",
+      "describe": "填写相对文件路径或格式允许的内置资源。"
+    },
+    {
+      "name": "文件列表",
+      "type": "fileList",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "@file",
+      "tag": "@file",
+      "describe": "填写一个或多个相对文件路径。"
+    },
+    {
+      "name": "浮点数",
+      "type": "float",
+      "rule": "^-?(?:\\d+(?:\\.\\d*)?|\\.\\d+)$",
+      "external": ":",
+      "offset": "",
+      "list": "",
+      "tag": "",
+      "describe": "填写整数或小数。"
+    },
+    {
+      "name": "整数",
+      "type": "integer",
+      "rule": "^-?\\d+$",
+      "external": ":",
+      "offset": "",
+      "list": "",
+      "tag": "",
+      "describe": "填写整数。"
+    },
+    {
+      "name": "动态整数",
+      "type": "logicInteger",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "@section(logicBoolean)",
+      "tag": "",
+      "describe": "填写整数或返回数值的逻辑表达式；运行时按整数语义使用。"
+    },
+    {
+      "name": "动态浮点数",
+      "type": "logicFloat",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "@section(logicBoolean)",
+      "tag": "",
+      "describe": "填写整数、小数或返回数值的逻辑表达式。"
+    },
+    {
+      "name": "逻辑布尔",
+      "type": "logicBoolean",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "@section(logicBoolean)",
+      "tag": "",
+      "describe": "填写 true、false 或逻辑表达式。"
+    },
+    {
+      "name": "内存声明或表达式",
+      "type": "memory",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "",
+      "tag": "",
+      "describe": "填写单位内存声明或内存表达式。"
+    },
+    {
+      "name": "抛射体引用",
+      "type": "projectileRef",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "@section(projectile)",
+      "tag": "@section(projectile)",
+      "describe": "引用抛射体分区。"
+    },
+    {
+      "name": "资源表达式",
+      "type": "resource",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "",
+      "tag": "",
+      "describe": "填写价格、资源数量或资源表达式。"
+    },
+    {
+      "name": "资源引用",
+      "type": "resourceRef",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "@section(resource),@section(global_resource)",
+      "tag": "@section(resource),@section(global_resource)",
+      "describe": "引用局部或全局资源分区。"
+    },
+    {
+      "name": "分区引用",
+      "type": "sectionRef",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "",
+      "tag": "@section",
+      "describe": "引用一个命名分区。"
+    },
+    {
+      "name": "字符串",
+      "type": "string",
+      "rule": ".*",
+      "external": ":",
+      "offset": "",
+      "list": "",
+      "tag": "",
+      "describe": "填写文本。"
+    },
+    {
+      "name": "标签引用",
+      "type": "tagRef",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "",
+      "tag": "",
+      "describe": "填写一个或多个单位标签。"
+    },
+    {
+      "name": "时间",
+      "type": "time",
+      "rule": "^-?(?:\\d+(?:\\.\\d*)?|\\.\\d+)(?:s)?$",
+      "external": ":",
+      "offset": "",
+      "list": "",
+      "tag": "",
+      "describe": "填写 tick 数，或以 s 结尾填写秒数。"
+    },
+    {
+      "name": "炮塔引用",
+      "type": "turretRef",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "@section(turret)",
+      "tag": "@section(turret)",
+      "describe": "引用炮塔分区。"
+    },
+    {
+      "name": "单位引用",
+      "type": "unitRef",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "@section(unitReference)",
+      "tag": "",
+      "describe": "填写单位名、内置单位名或单位引用表达式。"
+    },
+    {
+      "name": "未知",
+      "type": "unknown",
+      "rule": ".*",
+      "external": ":",
+      "offset": "",
+      "list": "",
+      "tag": "",
+      "describe": "该键在不同分区的值类型不一致，按字段说明填写。"
+    },
+    {
+      "name": "单位事件",
+      "type": "unitEvent",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "attachmentRemoved,completeAndActive,created,destroyed,enteredTransport,killedAnyUnit,leftTransport,newMessage,newWaypointGivenByPlayer,queuedUnitFinished,queueItemAdded,queueItemCancelled,teamChanged,teleported,tookDamage,touchTargetSuccess,transportingNewUnit,transportUnloadedOrRemovedUnit",
+      "tag": "",
+      "describe": "填写 autoTriggerOnEvent 支持的事件名，多个事件用逗号分隔。"
+    },
+    {
+      "name": "生成单位列表",
+      "type": "spawnUnitList",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "addResources=,aggressiveTeam=,alwaysStartDirAtZero=,alwayStartDirAtZero=,copyWaypointsFrom=,falling=,gridAlign=,maxSpawnLimit=,neutralTeam=,offsetDir=,offsetHeight=,offsetRandomDir=,offsetRandomX=,offsetRandomXY=,offsetRandomY=,offsetX=,offsetY=,setToTeamOfLastAttacker=,skipIfOverlapping=,spawnChance=,spawnSource=,techLevel=,transportedUnitsToTransfer=",
+      "tag": "",
+      "describe": "填写单位名、*数量及括号内生成参数。"
+    },
+    {
+      "name": "生成弹丸列表",
+      "type": "spawnProjectileList",
+      "rule": ".+",
+      "external": ":",
+      "offset": "",
+      "list": "maxSpawnLimit=,offsetDir=,offsetHeight=,offsetRandomDir=,offsetRandomX=,offsetRandomXY=,offsetRandomY=,offsetX=,offsetY=,recursionLimit=,spawnChance=,xOffsetAbsolute=,xOffsetRelative=,yOffsetAbsolute=,yOffsetRelative=",
+      "tag": "",
+      "describe": "填写抛射体名、*数量及括号内生成参数。"
+    },
+    {
+      "name": "补全片段",
+      "type": "fragment",
+      "rule": ".*",
+      "external": "",
+      "offset": "",
+      "list": "",
+      "tag": "",
+      "describe": "嵌套语法补全片段，插入时不追加冒号。"
+    }
+  ]
+}

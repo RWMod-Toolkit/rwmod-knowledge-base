@@ -1,0 +1,18 @@
+node_modules/
+
+# 未获明确再分发许可的原文、派生规范和本地数据库
+local/
+
+# 确定性生成产物
+*.db
+*.db-shm
+*.db-wal
+*.tmp
+
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+release/

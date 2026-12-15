@@ -1,0 +1,16 @@
+{
+  "name": "rwmod-knowledge-base",
+  "version": "0.5.1",
+  "private": true,
+  "description": "Rust Warfare RWMod 超级整合代码表",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node scripts/validate.mjs",
+    "test": "npm run check",
+    "release": "node scripts/release.mjs"
+  }
+}

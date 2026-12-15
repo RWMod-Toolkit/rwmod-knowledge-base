@@ -1,0 +1,3 @@
+[submodule "extensions/rwmod-pattern-library"]
+	path = extensions/rwmod-pattern-library
+	url = https://github.com/RWMod-Toolkit/rwmod-pattern-library.git

@@ -1,0 +1,157 @@
+{
+  "name": "RWMod 分区",
+  "data": [
+    {
+      "code": "action",
+      "translate": "行动",
+      "needName": true
+    },
+    {
+      "code": "ai",
+      "translate": "AI",
+      "needName": false
+    },
+    {
+      "code": "animation",
+      "translate": "动画",
+      "needName": true
+    },
+    {
+      "code": "arm",
+      "translate": "臂",
+      "needName": true
+    },
+    {
+      "code": "attachment",
+      "translate": "附属槽",
+      "needName": true
+    },
+    {
+      "code": "attack",
+      "translate": "攻击",
+      "needName": false
+    },
+    {
+      "code": "canBuild",
+      "translate": "可建造项",
+      "needName": true
+    },
+    {
+      "code": "core",
+      "translate": "核心",
+      "needName": false
+    },
+    {
+      "code": "decal",
+      "translate": "贴花",
+      "needName": true
+    },
+    {
+      "code": "effect",
+      "translate": "效果",
+      "needName": true
+    },
+    {
+      "code": "global_resource",
+      "translate": "全局资源",
+      "needName": true
+    },
+    {
+      "code": "graphics",
+      "translate": "图像",
+      "needName": false
+    },
+    {
+      "code": "hiddenAction",
+      "translate": "隐藏行动",
+      "needName": true
+    },
+    {
+      "code": "leg",
+      "translate": "腿",
+      "needName": true
+    },
+    {
+      "code": "logicBoolean",
+      "translate": "逻辑布尔",
+      "needName": false,
+      "isAvailable": false
+    },
+    {
+      "code": "mod",
+      "translate": "模组信息",
+      "needName": false
+    },
+    {
+      "code": "movement",
+      "translate": "移动",
+      "needName": false
+    },
+    {
+      "code": "music",
+      "translate": "音乐",
+      "needName": false
+    },
+    {
+      "code": "placementRule",
+      "translate": "放置规则",
+      "needName": true
+    },
+    {
+      "code": "projectile",
+      "translate": "抛射体",
+      "needName": true
+    },
+    {
+      "code": "resource",
+      "translate": "资源",
+      "needName": true
+    },
+    {
+      "code": "spawnProjectileParameter",
+      "translate": "生成弹丸参数",
+      "needName": false,
+      "isAvailable": false
+    },
+    {
+      "code": "spawnUnitParameter",
+      "translate": "生成单位参数",
+      "needName": false,
+      "isAvailable": false
+    },
+    {
+      "code": "template",
+      "translate": "模板",
+      "needName": true
+    },
+    {
+      "code": "templateDirective",
+      "translate": "模板指令",
+      "needName": false,
+      "isAvailable": false
+    },
+    {
+      "code": "turret",
+      "translate": "炮塔",
+      "needName": true
+    },
+    {
+      "code": "unitEvent",
+      "translate": "单位事件",
+      "needName": false,
+      "isAvailable": false
+    },
+    {
+      "code": "unitEventParameter",
+      "translate": "单位事件参数",
+      "needName": false,
+      "isAvailable": false
+    },
+    {
+      "code": "unitReference",
+      "translate": "单位引用",
+      "needName": false,
+      "isAvailable": false
+    }
+  ]
+}

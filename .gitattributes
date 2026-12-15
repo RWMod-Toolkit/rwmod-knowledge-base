@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.md text eol=lf
+*.mjs text eol=lf
+*.db binary
+
+# 固定上游提交的 RWini 原始数据按字节归档，不改写其历史空白。
+sources/rwini-plugin/2.1.4/*.json -whitespace

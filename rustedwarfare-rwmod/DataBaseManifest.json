@@ -1,0 +1,19 @@
+{
+  "id": "rustedwarfare-rwmod",
+  "name": "Rust Warfare RWMod 超级整合代码表",
+  "author": "RWMod-Toolkit/rwmod-knowledge-base",
+  "describe": "面向《铁锈战争》1.15 RWMod 的纯净超级整合代码表。",
+  "versionNumber": 1,
+  "versionName": "1.0.0",
+  "minAppVersion": 27,
+  "updateLog": [
+    "2026-07-29：首次发布人工审核综合代码表，补全事件、模板与生成列表参数。"
+  ],
+  "tables": {
+    "code": "/tables/code.json",
+    "chain_inspection": "/tables/chain_inspection.json",
+    "section": "/tables/section.json",
+    "value_type": "/tables/value_type.json",
+    "game_version": "/tables/game_version.json"
+  }
+}
